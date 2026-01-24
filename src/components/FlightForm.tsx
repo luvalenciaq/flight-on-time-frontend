@@ -2,7 +2,8 @@ import { useState } from "react";
 import airlines from "../data/airlines.json";
 import originAirports from "../data/airports-origin.json";
 import destinationAirports from "../data/airports-destination.json";
-import { PredictionResponse, FlightInfo } from "../types/flight";
+import { FlightInfo } from "../types/flight";
+import { PredictionResponse } from "../types/prediction";
 
 import { AirportAutocomplete } from "./AirportAutocomplete";
 import { useFlightForm } from "../hooks/useFlightForm";
@@ -29,7 +30,7 @@ export const FlightForm = ({ onResult }: Props) => {
 
       /* 🔴🔴🔴 CONFIGURA TU API AQUÍ 🔴🔴🔴 */
       const response = await fetch(
-        "http://localhost:8080/predict", // ⬅️ CAMBIAR
+        "http://localhost:8080/predict/detailed", // ⬅️ CAMBIAR
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

@@ -6,9 +6,9 @@ export const Footer = () => {
         {/* BLOQUE IZQUIERDO — TECNOLOGÍA */}
         <div className="flex flex-col gap-2 text-center md:text-left">
           <h4 className="text-sm font-black uppercase tracking-widest text-primary">
-            Tecnología
+            HACKATON 2026 - GRUPO 06 DATA SCIENCE
           </h4>
-          <p className="text-xs text-accent-blue leading-relaxed max-w-md">
+          <p className="text-xs text-background-dark leading-relaxed max-w-md">
             Plataforma basada en un modelo predictivo entrenado con datos
             históricos de vuelos, expuesto mediante una API REST e integrado
             con servicios externos de clima para el análisis operativo.
@@ -16,7 +16,7 @@ export const Footer = () => {
         </div>
 
         {/* BLOQUE DERECHO — LEGAL */}
-        <div className="text-[10px] text-accent-blue font-semibold tracking-wider uppercase text-center md:text-right max-w-xs">
+        <div className="text-[10px] text-main font-semibold tracking-wider uppercase text-center md:text-right max-w-xs">
           Uso interno para análisis operativo.  
           Las predicciones no garantizan resultados reales.
           <br />

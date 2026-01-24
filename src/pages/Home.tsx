@@ -2,11 +2,7 @@ import { useState } from "react";
 import { FlightForm } from "../components/FlightForm";
 import { PredictionCard } from "../components/PredictionCard";
 import { CloudSun } from "lucide-react";
-
-interface PredictionResponse {
-  prevision: string;
-  probabilidad: number;
-}
+import { PredictionResponse } from "../types/prediction";
 
 interface FlightInfo {
   aerolinea: string;
@@ -15,7 +11,7 @@ interface FlightInfo {
   fecha_partida: string;
 }
 
-export const Home = () => {
+const Home = () => {
   const [prediction, setPrediction] = useState<PredictionResponse | null>(null);
   const [flight, setFlight] = useState<FlightInfo | null>(null);
 
@@ -49,16 +45,15 @@ export const Home = () => {
           }}
         />
       </div>
-  
-
-
 
       {/* RESULTADO */}
       {prediction && flight && (
-        <section className="mt-16 mb-12">
+        <section className="bg-white dark:bg-[#1f2029] rounded-xl border border-border-gray/30 shadow-lg p-8 mb-10">
           <PredictionCard prediction={prediction} flight={flight} />
         </section>
       )}
     </div>
   );
 };
+
+export default Home;

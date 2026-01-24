@@ -1,0 +1,9 @@
+[
+  { "code": "G4", "name": "Allegiant Air" },
+  { "code": "C5", "name": "CommuteAir" },
+  { "code": "DL", "name": "Delta Air Lines" },
+  { "code": "YX", "name": "Republic Airways" },
+  { "code": "AA", "name": "American Airlines" },
+  { "code": "OO", "name": "SkyWest Airlines" },
+  { "code": "UA", "name": "United Airlines" }
+]
